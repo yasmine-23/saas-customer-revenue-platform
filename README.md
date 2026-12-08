@@ -1,6 +1,6 @@
 # SaaS Customer Intelligence & Revenue Analytics Platform
 
-**Status:** Planned
+**Status:** en cours
 
 This project builds an analytics platform for a subscription business by
 integrating synthetic CRM, subscription, and billing data. Incremental dbt
