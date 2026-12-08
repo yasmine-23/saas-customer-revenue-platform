@@ -1,0 +1,7 @@
+event_id,subscription_id,customer_id,effective_date,event_type,plan_id
+evt_001,sub_001,cus_001,2026-01-10,started,basic_monthly
+evt_002,sub_001,cus_001,2026-02-15,plan_changed,pro_monthly
+evt_003,sub_001,cus_001,2026-03-01,cancelled,
+evt_004,sub_002,cus_002,2026-04-01,started,starter_annual
+evt_005,sub_001,cus_001,2026-05-01,reactivated,pro_monthly
+evt_006,sub_001,cus_001,2026-06-01,plan_changed,basic_monthly

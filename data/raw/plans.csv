@@ -1,0 +1,4 @@
+plan_id,plan_name,billing_interval,price_amount,currency
+basic_monthly,Basic,monthly,30.00,EUR
+pro_monthly,Pro,monthly,50.00,EUR
+starter_annual,Starter,annual,240.00,EUR
