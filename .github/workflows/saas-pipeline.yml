@@ -41,3 +41,32 @@ jobs:
         run: |
           "$RUNNER_TEMP/airflow-venv/bin/airflow" db migrate
           "$RUNNER_TEMP/airflow-venv/bin/python" dags/saas_revenue_pipeline.py
+
+      - name: Verify failure and recovery
+        env:
+          AIRFLOW_HOME: ${{ runner.temp }}/airflow
+          AIRFLOW__CORE__DAGS_FOLDER: ${{ github.workspace }}/dags
+          AIRFLOW__CORE__LOAD_EXAMPLES: 'false'
+        run: |
+          airflow_python="$RUNNER_TEMP/airflow-venv/bin/python"
+          failure_log="$RUNNER_TEMP/saas-missing-invoice.log"
+
+          mv data/raw/invoices.csv data/raw/invoices.csv.disabled
+          trap 'mv data/raw/invoices.csv.disabled data/raw/invoices.csv' EXIT
+
+          if "$airflow_python" dags/saas_revenue_pipeline.py > "$failure_log" 2>&1; then
+            cat "$failure_log"
+            echo "Expected the DAG to fail with invoices.csv missing."
+            exit 1
+          fi
+
+          cat "$failure_log"
+          grep -F 'invoices.csv' "$failure_log"
+          if grep -Fq 'Running with dbt=' "$failure_log"; then
+            echo "dbt started despite the load failure."
+            exit 1
+          fi
+
+          mv data/raw/invoices.csv.disabled data/raw/invoices.csv
+          trap - EXIT
+          "$airflow_python" dags/saas_revenue_pipeline.py
