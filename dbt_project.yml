@@ -1,0 +1,10 @@
+name: saas_revenue
+version: '1.0.0'
+config-version: 2
+
+profile: saas_revenue
+model-paths: ["models"]
+
+models:
+  saas_revenue:
+    +materialized: view

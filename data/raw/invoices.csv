@@ -1,0 +1,7 @@
+invoice_id,subscription_id,invoice_date,amount,currency
+inv_001,sub_001,2026-01-10,30.00,EUR
+inv_002,sub_001,2026-02-10,30.00,EUR
+inv_003,sub_001,2026-02-15,15.00,EUR
+inv_004,sub_002,2026-04-01,240.00,EUR
+inv_005,sub_001,2026-05-01,50.00,EUR
+inv_006,sub_001,2026-06-01,30.00,EUR

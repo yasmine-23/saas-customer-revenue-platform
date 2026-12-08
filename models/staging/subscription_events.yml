@@ -1,0 +1,61 @@
+version: 2
+
+sources:
+  - name: raw
+    schema: raw
+    tables:
+      - name: customers
+      - name: plans
+      - name: invoices
+      - name: subscription_events
+
+models:
+  - name: stg_customers
+    columns:
+      - name: customer_id
+        data_tests:
+          - not_null
+          - unique
+
+  - name: stg_plans
+    columns:
+      - name: plan_id
+        data_tests:
+          - not_null
+          - unique
+      - name: price_amount
+        data_tests:
+          - not_null
+
+  - name: stg_invoices
+    columns:
+      - name: invoice_id
+        data_tests:
+          - not_null
+          - unique
+      - name: amount
+        data_tests:
+          - not_null
+
+  - name: stg_subscription_events
+    columns:
+      - name: event_id
+        data_tests:
+          - not_null
+          - unique
+      - name: effective_date
+        data_tests:
+          - not_null
+      - name: customer_id
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('stg_customers')
+                field: customer_id
+      - name: plan_id
+        data_tests:
+          - relationships:
+              arguments:
+                to: ref('stg_plans')
+                field: plan_id

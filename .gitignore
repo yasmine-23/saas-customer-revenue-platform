@@ -1,0 +1,10 @@
+
+.venv/
+
+data/saas.duckdb
+
+data/saas.duckdb.wal
+
+target/
+
+logs/
