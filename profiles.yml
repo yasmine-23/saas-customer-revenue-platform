@@ -1,0 +1,8 @@
+saas_revenue:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: data/saas.duckdb
+      schema: staging
+      threads: 1
