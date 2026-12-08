@@ -1,0 +1,43 @@
+name: SaaS pipeline
+
+on:
+  push:
+    branches:
+      - feat/subscription-source-data
+      - main
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  airflow-pipeline:
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v6
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+
+      - name: Install DuckDB and dbt
+        run: |
+          python -m venv .venv
+          .venv/bin/python -m pip install -r requirements.txt
+
+      - name: Install Airflow
+        run: |
+          python -m venv "$RUNNER_TEMP/airflow-venv"
+          "$RUNNER_TEMP/airflow-venv/bin/python" -m pip install \
+            "apache-airflow==3.2.1" \
+            --constraint "https://raw.githubusercontent.com/apache/airflow/constraints-3.2.1/constraints-3.12.txt"
+
+      - name: Run the Airflow DAG
+        env:
+          AIRFLOW_HOME: ${{ runner.temp }}/airflow
+          AIRFLOW__CORE__DAGS_FOLDER: ${{ github.workspace }}/dags
+          AIRFLOW__CORE__LOAD_EXAMPLES: 'false'
+        run: |
+          "$RUNNER_TEMP/airflow-venv/bin/airflow" db migrate
+          "$RUNNER_TEMP/airflow-venv/bin/python" dags/saas_revenue_pipeline.py
