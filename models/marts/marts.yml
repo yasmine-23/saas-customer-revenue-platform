@@ -1,0 +1,159 @@
+version: 2
+
+# Every reporting table has an enforced contract: dbt refuses to build it if a column
+# is renamed, dropped or changes type, so a dashboard reading it cannot break silently.
+
+models:
+  - name: fct_monthly_mrr
+    description: Month-end MRR and its movements (new, expansion, contraction, churn, reactivation).
+    config:
+      contract: {enforced: true}
+    columns:
+      - name: month_end
+        data_type: date
+        description: Last day of the month.
+        data_tests: [not_null, unique]
+      - name: opening_mrr_eur
+        data_type: decimal(18, 2)
+        description: Closing MRR of the previous month.
+      - name: new_mrr_eur
+        data_type: decimal(18, 2)
+        description: MRR of subscriptions active for the first time.
+      - name: expansion_mrr_eur
+        data_type: decimal(18, 2)
+        description: Increase of subscriptions that were already active (upgrades).
+      - name: contraction_mrr_eur
+        data_type: decimal(18, 2)
+        description: Decrease of subscriptions that stay active (downgrades), negative.
+      - name: churn_mrr_eur
+        data_type: decimal(18, 2)
+        description: MRR lost from subscriptions cancelled during the month, negative.
+      - name: reactivation_mrr_eur
+        data_type: decimal(18, 2)
+        description: MRR of cancelled subscriptions that became active again.
+      - name: net_mrr_change_eur
+        data_type: decimal(18, 2)
+        description: Sum of all movements.
+      - name: closing_mrr_eur
+        data_type: decimal(18, 2)
+        description: Monthly recurring value of subscriptions active at month-end.
+
+  - name: fct_monthly_revenue
+    description: Closing MRR next to the amounts invoiced in the same month.
+    config:
+      contract: {enforced: true}
+    columns:
+      - name: month_end
+        data_type: date
+        data_tests: [not_null, unique]
+      - name: closing_mrr_eur
+        data_type: decimal(18, 2)
+      - name: invoiced_amount_eur
+        data_type: decimal(18, 2)
+        description: Invoices dated in the month (annual plans are invoiced up front).
+
+  - name: fct_monthly_customer_retention
+    description: Net and gross revenue retention and logo churn, computed per customer.
+    config:
+      contract: {enforced: true}
+    columns:
+      - name: month_end
+        data_type: date
+        data_tests: [not_null, unique]
+      - name: active_customers
+        data_type: integer
+        description: Customers with MRR at month-end.
+      - name: opening_active_customers
+        data_type: integer
+        description: Customers with MRR at the start of the month; the base of every rate.
+      - name: churned_customers
+        data_type: integer
+        description: Opening customers with no MRR left at month-end.
+      - name: opening_mrr_eur
+        data_type: decimal(18, 2)
+      - name: retained_mrr_eur
+        data_type: decimal(18, 2)
+        description: Closing MRR of the opening customers.
+      - name: gross_retained_mrr_eur
+        data_type: decimal(18, 2)
+        description: Same, each customer capped at its opening MRR (expansion ignored).
+      - name: net_revenue_retention
+        data_type: decimal(9, 4)
+      - name: gross_revenue_retention
+        data_type: decimal(9, 4)
+        description: Can never exceed 1, since expansion is ignored.
+        data_tests:
+          - between:
+              arguments:
+                min_value: 0
+                max_value: 1
+      - name: logo_churn_rate
+        data_type: decimal(9, 4)
+        data_tests:
+          - between:
+              arguments:
+                min_value: 0
+                max_value: 1
+
+  - name: fct_monthly_mrr_by_country
+    description: Closing MRR, active customers and average MRR per account, by country.
+    config:
+      contract: {enforced: true}
+    data_tests:
+      - unique_combination:
+          arguments:
+            columns: [month_end, country]
+    columns:
+      - name: month_end
+        data_type: date
+        data_tests: [not_null]
+      - name: country
+        data_type: varchar
+        data_tests: [not_null]
+      - name: closing_mrr_eur
+        data_type: decimal(18, 2)
+      - name: active_customers
+        data_type: integer
+      - name: arpa_eur
+        data_type: decimal(18, 2)
+        description: Average MRR per active customer.
+
+  - name: fct_customer_cohort_retention
+    description: >
+      Customers grouped by the month they first had MRR, followed month by month:
+      logo retention and revenue retention of each cohort.
+    config:
+      contract: {enforced: true}
+    data_tests:
+      - unique_combination:
+          arguments:
+            columns: [cohort_month, month_end]
+    columns:
+      - name: cohort_month
+        data_type: date
+        description: Month-end of the customer's first month with MRR.
+        data_tests: [not_null]
+      - name: month_end
+        data_type: date
+        data_tests: [not_null]
+      - name: months_since_start
+        data_type: integer
+      - name: cohort_customers
+        data_type: integer
+      - name: retained_customers
+        data_type: integer
+        description: Cohort customers with MRR at month-end (including returning ones).
+      - name: starting_mrr_eur
+        data_type: decimal(18, 2)
+        description: Cohort MRR in its first month.
+      - name: cohort_mrr_eur
+        data_type: decimal(18, 2)
+      - name: logo_retention_rate
+        data_type: decimal(9, 4)
+        data_tests:
+          - between:
+              arguments:
+                min_value: 0
+                max_value: 1
+      - name: revenue_retention_rate
+        data_type: decimal(9, 4)

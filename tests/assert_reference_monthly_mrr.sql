@@ -1,3 +1,5 @@
+{{ config(enabled = (var('dataset') == 'reference')) }}
+
 with expected(month_end, opening_mrr_eur, net_mrr_change_eur, closing_mrr_eur) as (
     values
         (date '2026-01-31',  0,  30, 30),

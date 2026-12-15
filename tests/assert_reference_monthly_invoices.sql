@@ -1,3 +1,5 @@
+{{ config(enabled = (var('dataset') == 'reference')) }}
+
 with expected(month_end, invoiced_amount_eur) as (
     values
         (date '2026-01-31',  30),

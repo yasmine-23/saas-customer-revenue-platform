@@ -2,6 +2,7 @@ with current_and_previous as (
     select
         month_end,
         subscription_id,
+        customer_id,
         is_active,
         closing_mrr_eur,
         lag(closing_mrr_eur, 1, 0) over subscription_history as opening_mrr_eur,
@@ -16,6 +17,7 @@ with current_and_previous as (
 select
     month_end,
     subscription_id,
+    customer_id,
     opening_mrr_eur,
     closing_mrr_eur,
     closing_mrr_eur - opening_mrr_eur as mrr_change_eur,

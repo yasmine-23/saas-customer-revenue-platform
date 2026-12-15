@@ -1,0 +1,348 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='658' height='694' viewBox='0 0 658 694' role='img' aria-label='Logo retention by signup cohort'>
+<title>Logo retention by signup cohort</title>
+<rect width='658' height='694' fill='#ffffff' rx='8'/>
+<text x='16.0' y='26.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='16' fill='#191919' text-anchor='start' font-weight='600'>Logo retention by signup cohort</text>
+<text x='16.0' y='44.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='12' fill='#666666' text-anchor='start' font-weight='normal'>Share of each cohort&#x27;s customers still paying, by months since start</text>
+<text x='16.0' y='88.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='11' fill='#666666' text-anchor='start' font-weight='normal'>Cohort</text>
+<text x='112.0' y='68.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='11' fill='#666666' text-anchor='start' font-weight='normal'>Months since start →</text>
+<text x='123.0' y='88.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='10' fill='#666666' text-anchor='middle' font-weight='normal'>0</text>
+<text x='189.0' y='88.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='10' fill='#666666' text-anchor='middle' font-weight='normal'>3</text>
+<text x='255.0' y='88.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='10' fill='#666666' text-anchor='middle' font-weight='normal'>6</text>
+<text x='321.0' y='88.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='10' fill='#666666' text-anchor='middle' font-weight='normal'>9</text>
+<text x='387.0' y='88.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='10' fill='#666666' text-anchor='middle' font-weight='normal'>12</text>
+<text x='453.0' y='88.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='10' fill='#666666' text-anchor='middle' font-weight='normal'>15</text>
+<text x='519.0' y='88.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='10' fill='#666666' text-anchor='middle' font-weight='normal'>18</text>
+<text x='585.0' y='88.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='10' fill='#666666' text-anchor='middle' font-weight='normal'>21</text>
+<text x='16.0' y='111.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='10' fill='#191919' text-anchor='start' font-weight='normal'>Jan 25</text>
+<text x='104.0' y='111.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='10' fill='#666666' text-anchor='end' font-weight='normal'>n=11</text>
+<rect x='113.0' y='97.0' width='20' height='20' rx='2' fill='#0e3d7e'><title>Jan 25 cohort, month 0: 100.0%</title></rect>
+<rect x='135.0' y='97.0' width='20' height='20' rx='2' fill='#1757ac'><title>Jan 25 cohort, month 1: 90.9%</title></rect>
+<rect x='157.0' y='97.0' width='20' height='20' rx='2' fill='#338ced'><title>Jan 25 cohort, month 2: 81.8%</title></rect>
+<rect x='179.0' y='97.0' width='20' height='20' rx='2' fill='#6aabf1'><title>Jan 25 cohort, month 3: 72.7%</title></rect>
+<rect x='201.0' y='97.0' width='20' height='20' rx='2' fill='#6aabf1'><title>Jan 25 cohort, month 4: 72.7%</title></rect>
+<rect x='223.0' y='97.0' width='20' height='20' rx='2' fill='#cce3fd'><title>Jan 25 cohort, month 5: 63.6%</title></rect>
+<rect x='245.0' y='97.0' width='20' height='20' rx='2' fill='#cce3fd'><title>Jan 25 cohort, month 6: 63.6%</title></rect>
+<rect x='267.0' y='97.0' width='20' height='20' rx='2' fill='#cce3fd'><title>Jan 25 cohort, month 7: 63.6%</title></rect>
+<rect x='289.0' y='97.0' width='20' height='20' rx='2' fill='#cce3fd'><title>Jan 25 cohort, month 8: 63.6%</title></rect>
+<rect x='311.0' y='97.0' width='20' height='20' rx='2' fill='#cce3fd'><title>Jan 25 cohort, month 9: 63.6%</title></rect>
+<rect x='333.0' y='97.0' width='20' height='20' rx='2' fill='#cce3fd'><title>Jan 25 cohort, month 10: 63.6%</title></rect>
+<rect x='355.0' y='97.0' width='20' height='20' rx='2' fill='#6aabf1'><title>Jan 25 cohort, month 11: 72.7%</title></rect>
+<rect x='377.0' y='97.0' width='20' height='20' rx='2' fill='#6aabf1'><title>Jan 25 cohort, month 12: 72.7%</title></rect>
+<rect x='399.0' y='97.0' width='20' height='20' rx='2' fill='#6aabf1'><title>Jan 25 cohort, month 13: 72.7%</title></rect>
+<rect x='421.0' y='97.0' width='20' height='20' rx='2' fill='#6aabf1'><title>Jan 25 cohort, month 14: 72.7%</title></rect>
+<rect x='443.0' y='97.0' width='20' height='20' rx='2' fill='#6aabf1'><title>Jan 25 cohort, month 15: 72.7%</title></rect>
+<rect x='465.0' y='97.0' width='20' height='20' rx='2' fill='#338ced'><title>Jan 25 cohort, month 16: 81.8%</title></rect>
+<rect x='487.0' y='97.0' width='20' height='20' rx='2' fill='#338ced'><title>Jan 25 cohort, month 17: 81.8%</title></rect>
+<rect x='509.0' y='97.0' width='20' height='20' rx='2' fill='#6aabf1'><title>Jan 25 cohort, month 18: 72.7%</title></rect>
+<rect x='531.0' y='97.0' width='20' height='20' rx='2' fill='#338ced'><title>Jan 25 cohort, month 19: 81.8%</title></rect>
+<rect x='553.0' y='97.0' width='20' height='20' rx='2' fill='#338ced'><title>Jan 25 cohort, month 20: 81.8%</title></rect>
+<rect x='575.0' y='97.0' width='20' height='20' rx='2' fill='#338ced'><title>Jan 25 cohort, month 21: 81.8%</title></rect>
+<rect x='597.0' y='97.0' width='20' height='20' rx='2' fill='#338ced'><title>Jan 25 cohort, month 22: 81.8%</title></rect>
+<text x='16.0' y='133.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='10' fill='#191919' text-anchor='start' font-weight='normal'>Feb 25</text>
+<text x='104.0' y='133.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='10' fill='#666666' text-anchor='end' font-weight='normal'>n=29</text>
+<rect x='113.0' y='119.0' width='20' height='20' rx='2' fill='#0e3d7e'><title>Feb 25 cohort, month 0: 100.0%</title></rect>
+<rect x='135.0' y='119.0' width='20' height='20' rx='2' fill='#0e3d7e'><title>Feb 25 cohort, month 1: 100.0%</title></rect>
+<rect x='157.0' y='119.0' width='20' height='20' rx='2' fill='#0e3d7e'><title>Feb 25 cohort, month 2: 100.0%</title></rect>
+<rect x='179.0' y='119.0' width='20' height='20' rx='2' fill='#0e3d7e'><title>Feb 25 cohort, month 3: 100.0%</title></rect>
+<rect x='201.0' y='119.0' width='20' height='20' rx='2' fill='#0e3d7e'><title>Feb 25 cohort, month 4: 96.5%</title></rect>
+<rect x='223.0' y='119.0' width='20' height='20' rx='2' fill='#0e3d7e'><title>Feb 25 cohort, month 5: 96.5%</title></rect>
+<rect x='245.0' y='119.0' width='20' height='20' rx='2' fill='#1757ac'><title>Feb 25 cohort, month 6: 89.7%</title></rect>
+<rect x='267.0' y='119.0' width='20' height='20' rx='2' fill='#1757ac'><title>Feb 25 cohort, month 7: 89.7%</title></rect>
+<rect x='289.0' y='119.0' width='20' height='20' rx='2' fill='#2370cd'><title>Feb 25 cohort, month 8: 86.2%</title></rect>
+<rect x='311.0' y='119.0' width='20' height='20' rx='2' fill='#2370cd'><title>Feb 25 cohort, month 9: 86.2%</title></rect>
+<rect x='333.0' y='119.0' width='20' height='20' rx='2' fill='#2370cd'><title>Feb 25 cohort, month 10: 86.2%</title></rect>
+<rect x='355.0' y='119.0' width='20' height='20' rx='2' fill='#2370cd'><title>Feb 25 cohort, month 11: 86.2%</title></rect>
+<rect x='377.0' y='119.0' width='20' height='20' rx='2' fill='#338ced'><title>Feb 25 cohort, month 12: 82.8%</title></rect>
+<rect x='399.0' y='119.0' width='20' height='20' rx='2' fill='#2370cd'><title>Feb 25 cohort, month 13: 86.2%</title></rect>
+<rect x='421.0' y='119.0' width='20' height='20' rx='2' fill='#338ced'><title>Feb 25 cohort, month 14: 82.8%</title></rect>
+<rect x='443.0' y='119.0' width='20' height='20' rx='2' fill='#338ced'><title>Feb 25 cohort, month 15: 82.8%</title></rect>
+<rect x='465.0' y='119.0' width='20' height='20' rx='2' fill='#6aabf1'><title>Feb 25 cohort, month 16: 75.9%</title></rect>
+<rect x='487.0' y='119.0' width='20' height='20' rx='2' fill='#338ced'><title>Feb 25 cohort, month 17: 79.3%</title></rect>
+<rect x='509.0' y='119.0' width='20' height='20' rx='2' fill='#338ced'><title>Feb 25 cohort, month 18: 79.3%</title></rect>
+<rect x='531.0' y='119.0' width='20' height='20' rx='2' fill='#338ced'><title>Feb 25 cohort, month 19: 82.8%</title></rect>
+<rect x='553.0' y='119.0' width='20' height='20' rx='2' fill='#338ced'><title>Feb 25 cohort, month 20: 79.3%</title></rect>
+<rect x='575.0' y='119.0' width='20' height='20' rx='2' fill='#338ced'><title>Feb 25 cohort, month 21: 79.3%</title></rect>
+<text x='16.0' y='155.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='10' fill='#191919' text-anchor='start' font-weight='normal'>Mar 25</text>
+<text x='104.0' y='155.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='10' fill='#666666' text-anchor='end' font-weight='normal'>n=68</text>
+<rect x='113.0' y='141.0' width='20' height='20' rx='2' fill='#0e3d7e'><title>Mar 25 cohort, month 0: 100.0%</title></rect>
+<rect x='135.0' y='141.0' width='20' height='20' rx='2' fill='#0e3d7e'><title>Mar 25 cohort, month 1: 95.6%</title></rect>
+<rect x='157.0' y='141.0' width='20' height='20' rx='2' fill='#1757ac'><title>Mar 25 cohort, month 2: 92.7%</title></rect>
+<rect x='179.0' y='141.0' width='20' height='20' rx='2' fill='#1757ac'><title>Mar 25 cohort, month 3: 91.2%</title></rect>
+<rect x='201.0' y='141.0' width='20' height='20' rx='2' fill='#1757ac'><title>Mar 25 cohort, month 4: 89.7%</title></rect>
+<rect x='223.0' y='141.0' width='20' height='20' rx='2' fill='#1757ac'><title>Mar 25 cohort, month 5: 89.7%</title></rect>
+<rect x='245.0' y='141.0' width='20' height='20' rx='2' fill='#1757ac'><title>Mar 25 cohort, month 6: 91.2%</title></rect>
+<rect x='267.0' y='141.0' width='20' height='20' rx='2' fill='#1757ac'><title>Mar 25 cohort, month 7: 91.2%</title></rect>
+<rect x='289.0' y='141.0' width='20' height='20' rx='2' fill='#1757ac'><title>Mar 25 cohort, month 8: 89.7%</title></rect>
+<rect x='311.0' y='141.0' width='20' height='20' rx='2' fill='#1757ac'><title>Mar 25 cohort, month 9: 89.7%</title></rect>
+<rect x='333.0' y='141.0' width='20' height='20' rx='2' fill='#1757ac'><title>Mar 25 cohort, month 10: 89.7%</title></rect>
+<rect x='355.0' y='141.0' width='20' height='20' rx='2' fill='#2370cd'><title>Mar 25 cohort, month 11: 88.2%</title></rect>
+<rect x='377.0' y='141.0' width='20' height='20' rx='2' fill='#2370cd'><title>Mar 25 cohort, month 12: 88.2%</title></rect>
+<rect x='399.0' y='141.0' width='20' height='20' rx='2' fill='#1757ac'><title>Mar 25 cohort, month 13: 89.7%</title></rect>
+<rect x='421.0' y='141.0' width='20' height='20' rx='2' fill='#2370cd'><title>Mar 25 cohort, month 14: 86.8%</title></rect>
+<rect x='443.0' y='141.0' width='20' height='20' rx='2' fill='#2370cd'><title>Mar 25 cohort, month 15: 85.3%</title></rect>
+<rect x='465.0' y='141.0' width='20' height='20' rx='2' fill='#2370cd'><title>Mar 25 cohort, month 16: 83.8%</title></rect>
+<rect x='487.0' y='141.0' width='20' height='20' rx='2' fill='#6aabf1'><title>Mar 25 cohort, month 17: 76.5%</title></rect>
+<rect x='509.0' y='141.0' width='20' height='20' rx='2' fill='#6aabf1'><title>Mar 25 cohort, month 18: 76.5%</title></rect>
+<rect x='531.0' y='141.0' width='20' height='20' rx='2' fill='#6aabf1'><title>Mar 25 cohort, month 19: 76.5%</title></rect>
+<rect x='553.0' y='141.0' width='20' height='20' rx='2' fill='#9dc8f7'><title>Mar 25 cohort, month 20: 70.6%</title></rect>
+<text x='16.0' y='177.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='10' fill='#191919' text-anchor='start' font-weight='normal'>Apr 25</text>
+<text x='104.0' y='177.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='10' fill='#666666' text-anchor='end' font-weight='normal'>n=83</text>
+<rect x='113.0' y='163.0' width='20' height='20' rx='2' fill='#0e3d7e'><title>Apr 25 cohort, month 0: 100.0%</title></rect>
+<rect x='135.0' y='163.0' width='20' height='20' rx='2' fill='#0e3d7e'><title>Apr 25 cohort, month 1: 95.2%</title></rect>
+<rect x='157.0' y='163.0' width='20' height='20' rx='2' fill='#1757ac'><title>Apr 25 cohort, month 2: 89.2%</title></rect>
+<rect x='179.0' y='163.0' width='20' height='20' rx='2' fill='#2370cd'><title>Apr 25 cohort, month 3: 86.8%</title></rect>
+<rect x='201.0' y='163.0' width='20' height='20' rx='2' fill='#1757ac'><title>Apr 25 cohort, month 4: 90.4%</title></rect>
+<rect x='223.0' y='163.0' width='20' height='20' rx='2' fill='#2370cd'><title>Apr 25 cohort, month 5: 86.8%</title></rect>
+<rect x='245.0' y='163.0' width='20' height='20' rx='2' fill='#2370cd'><title>Apr 25 cohort, month 6: 85.5%</title></rect>
+<rect x='267.0' y='163.0' width='20' height='20' rx='2' fill='#2370cd'><title>Apr 25 cohort, month 7: 84.3%</title></rect>
+<rect x='289.0' y='163.0' width='20' height='20' rx='2' fill='#2370cd'><title>Apr 25 cohort, month 8: 83.1%</title></rect>
+<rect x='311.0' y='163.0' width='20' height='20' rx='2' fill='#338ced'><title>Apr 25 cohort, month 9: 79.5%</title></rect>
+<rect x='333.0' y='163.0' width='20' height='20' rx='2' fill='#338ced'><title>Apr 25 cohort, month 10: 78.3%</title></rect>
+<rect x='355.0' y='163.0' width='20' height='20' rx='2' fill='#338ced'><title>Apr 25 cohort, month 11: 79.5%</title></rect>
+<rect x='377.0' y='163.0' width='20' height='20' rx='2' fill='#338ced'><title>Apr 25 cohort, month 12: 79.5%</title></rect>
+<rect x='399.0' y='163.0' width='20' height='20' rx='2' fill='#338ced'><title>Apr 25 cohort, month 13: 79.5%</title></rect>
+<rect x='421.0' y='163.0' width='20' height='20' rx='2' fill='#6aabf1'><title>Apr 25 cohort, month 14: 75.9%</title></rect>
+<rect x='443.0' y='163.0' width='20' height='20' rx='2' fill='#9dc8f7'><title>Apr 25 cohort, month 15: 69.9%</title></rect>
+<rect x='465.0' y='163.0' width='20' height='20' rx='2' fill='#9dc8f7'><title>Apr 25 cohort, month 16: 69.9%</title></rect>
+<rect x='487.0' y='163.0' width='20' height='20' rx='2' fill='#9dc8f7'><title>Apr 25 cohort, month 17: 71.1%</title></rect>
+<rect x='509.0' y='163.0' width='20' height='20' rx='2' fill='#6aabf1'><title>Apr 25 cohort, month 18: 73.5%</title></rect>
+<rect x='531.0' y='163.0' width='20' height='20' rx='2' fill='#9dc8f7'><title>Apr 25 cohort, month 19: 71.1%</title></rect>
+<text x='16.0' y='199.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='10' fill='#191919' text-anchor='start' font-weight='normal'>May 25</text>
+<text x='104.0' y='199.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='10' fill='#666666' text-anchor='end' font-weight='normal'>n=106</text>
+<rect x='113.0' y='185.0' width='20' height='20' rx='2' fill='#0e3d7e'><title>May 25 cohort, month 0: 100.0%</title></rect>
+<rect x='135.0' y='185.0' width='20' height='20' rx='2' fill='#0e3d7e'><title>May 25 cohort, month 1: 96.2%</title></rect>
+<rect x='157.0' y='185.0' width='20' height='20' rx='2' fill='#1757ac'><title>May 25 cohort, month 2: 92.5%</title></rect>
+<rect x='179.0' y='185.0' width='20' height='20' rx='2' fill='#1757ac'><title>May 25 cohort, month 3: 90.6%</title></rect>
+<rect x='201.0' y='185.0' width='20' height='20' rx='2' fill='#1757ac'><title>May 25 cohort, month 4: 88.7%</title></rect>
+<rect x='223.0' y='185.0' width='20' height='20' rx='2' fill='#2370cd'><title>May 25 cohort, month 5: 86.8%</title></rect>
+<rect x='245.0' y='185.0' width='20' height='20' rx='2' fill='#2370cd'><title>May 25 cohort, month 6: 84.9%</title></rect>
+<rect x='267.0' y='185.0' width='20' height='20' rx='2' fill='#338ced'><title>May 25 cohort, month 7: 81.1%</title></rect>
+<rect x='289.0' y='185.0' width='20' height='20' rx='2' fill='#338ced'><title>May 25 cohort, month 8: 82.1%</title></rect>
+<rect x='311.0' y='185.0' width='20' height='20' rx='2' fill='#338ced'><title>May 25 cohort, month 9: 81.1%</title></rect>
+<rect x='333.0' y='185.0' width='20' height='20' rx='2' fill='#338ced'><title>May 25 cohort, month 10: 80.2%</title></rect>
+<rect x='355.0' y='185.0' width='20' height='20' rx='2' fill='#6aabf1'><title>May 25 cohort, month 11: 75.5%</title></rect>
+<rect x='377.0' y='185.0' width='20' height='20' rx='2' fill='#6aabf1'><title>May 25 cohort, month 12: 75.5%</title></rect>
+<rect x='399.0' y='185.0' width='20' height='20' rx='2' fill='#6aabf1'><title>May 25 cohort, month 13: 74.5%</title></rect>
+<rect x='421.0' y='185.0' width='20' height='20' rx='2' fill='#6aabf1'><title>May 25 cohort, month 14: 76.4%</title></rect>
+<rect x='443.0' y='185.0' width='20' height='20' rx='2' fill='#6aabf1'><title>May 25 cohort, month 15: 74.5%</title></rect>
+<rect x='465.0' y='185.0' width='20' height='20' rx='2' fill='#6aabf1'><title>May 25 cohort, month 16: 72.6%</title></rect>
+<rect x='487.0' y='185.0' width='20' height='20' rx='2' fill='#6aabf1'><title>May 25 cohort, month 17: 72.6%</title></rect>
+<rect x='509.0' y='185.0' width='20' height='20' rx='2' fill='#6aabf1'><title>May 25 cohort, month 18: 74.5%</title></rect>
+<text x='16.0' y='221.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='10' fill='#191919' text-anchor='start' font-weight='normal'>Jun 25</text>
+<text x='104.0' y='221.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='10' fill='#666666' text-anchor='end' font-weight='normal'>n=118</text>
+<rect x='113.0' y='207.0' width='20' height='20' rx='2' fill='#0e3d7e'><title>Jun 25 cohort, month 0: 100.0%</title></rect>
+<rect x='135.0' y='207.0' width='20' height='20' rx='2' fill='#0e3d7e'><title>Jun 25 cohort, month 1: 97.5%</title></rect>
+<rect x='157.0' y='207.0' width='20' height='20' rx='2' fill='#1757ac'><title>Jun 25 cohort, month 2: 94.1%</title></rect>
+<rect x='179.0' y='207.0' width='20' height='20' rx='2' fill='#1757ac'><title>Jun 25 cohort, month 3: 92.4%</title></rect>
+<rect x='201.0' y='207.0' width='20' height='20' rx='2' fill='#1757ac'><title>Jun 25 cohort, month 4: 91.5%</title></rect>
+<rect x='223.0' y='207.0' width='20' height='20' rx='2' fill='#1757ac'><title>Jun 25 cohort, month 5: 89.8%</title></rect>
+<rect x='245.0' y='207.0' width='20' height='20' rx='2' fill='#1757ac'><title>Jun 25 cohort, month 6: 89.8%</title></rect>
+<rect x='267.0' y='207.0' width='20' height='20' rx='2' fill='#2370cd'><title>Jun 25 cohort, month 7: 87.3%</title></rect>
+<rect x='289.0' y='207.0' width='20' height='20' rx='2' fill='#2370cd'><title>Jun 25 cohort, month 8: 83.9%</title></rect>
+<rect x='311.0' y='207.0' width='20' height='20' rx='2' fill='#2370cd'><title>Jun 25 cohort, month 9: 83.9%</title></rect>
+<rect x='333.0' y='207.0' width='20' height='20' rx='2' fill='#338ced'><title>Jun 25 cohort, month 10: 78.0%</title></rect>
+<rect x='355.0' y='207.0' width='20' height='20' rx='2' fill='#338ced'><title>Jun 25 cohort, month 11: 79.7%</title></rect>
+<rect x='377.0' y='207.0' width='20' height='20' rx='2' fill='#338ced'><title>Jun 25 cohort, month 12: 78.8%</title></rect>
+<rect x='399.0' y='207.0' width='20' height='20' rx='2' fill='#338ced'><title>Jun 25 cohort, month 13: 78.0%</title></rect>
+<rect x='421.0' y='207.0' width='20' height='20' rx='2' fill='#6aabf1'><title>Jun 25 cohort, month 14: 76.3%</title></rect>
+<rect x='443.0' y='207.0' width='20' height='20' rx='2' fill='#6aabf1'><title>Jun 25 cohort, month 15: 75.4%</title></rect>
+<rect x='465.0' y='207.0' width='20' height='20' rx='2' fill='#6aabf1'><title>Jun 25 cohort, month 16: 74.6%</title></rect>
+<rect x='487.0' y='207.0' width='20' height='20' rx='2' fill='#6aabf1'><title>Jun 25 cohort, month 17: 72.9%</title></rect>
+<text x='16.0' y='243.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='10' fill='#191919' text-anchor='start' font-weight='normal'>Jul 25</text>
+<text x='104.0' y='243.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='10' fill='#666666' text-anchor='end' font-weight='normal'>n=146</text>
+<rect x='113.0' y='229.0' width='20' height='20' rx='2' fill='#0e3d7e'><title>Jul 25 cohort, month 0: 100.0%</title></rect>
+<rect x='135.0' y='229.0' width='20' height='20' rx='2' fill='#0e3d7e'><title>Jul 25 cohort, month 1: 98.0%</title></rect>
+<rect x='157.0' y='229.0' width='20' height='20' rx='2' fill='#0e3d7e'><title>Jul 25 cohort, month 2: 94.5%</title></rect>
+<rect x='179.0' y='229.0' width='20' height='20' rx='2' fill='#1757ac'><title>Jul 25 cohort, month 3: 93.2%</title></rect>
+<rect x='201.0' y='229.0' width='20' height='20' rx='2' fill='#1757ac'><title>Jul 25 cohort, month 4: 89.7%</title></rect>
+<rect x='223.0' y='229.0' width='20' height='20' rx='2' fill='#2370cd'><title>Jul 25 cohort, month 5: 85.6%</title></rect>
+<rect x='245.0' y='229.0' width='20' height='20' rx='2' fill='#2370cd'><title>Jul 25 cohort, month 6: 86.3%</title></rect>
+<rect x='267.0' y='229.0' width='20' height='20' rx='2' fill='#2370cd'><title>Jul 25 cohort, month 7: 84.9%</title></rect>
+<rect x='289.0' y='229.0' width='20' height='20' rx='2' fill='#2370cd'><title>Jul 25 cohort, month 8: 85.6%</title></rect>
+<rect x='311.0' y='229.0' width='20' height='20' rx='2' fill='#2370cd'><title>Jul 25 cohort, month 9: 84.2%</title></rect>
+<rect x='333.0' y='229.0' width='20' height='20' rx='2' fill='#2370cd'><title>Jul 25 cohort, month 10: 84.9%</title></rect>
+<rect x='355.0' y='229.0' width='20' height='20' rx='2' fill='#2370cd'><title>Jul 25 cohort, month 11: 84.2%</title></rect>
+<rect x='377.0' y='229.0' width='20' height='20' rx='2' fill='#2370cd'><title>Jul 25 cohort, month 12: 82.9%</title></rect>
+<rect x='399.0' y='229.0' width='20' height='20' rx='2' fill='#338ced'><title>Jul 25 cohort, month 13: 81.5%</title></rect>
+<rect x='421.0' y='229.0' width='20' height='20' rx='2' fill='#338ced'><title>Jul 25 cohort, month 14: 79.5%</title></rect>
+<rect x='443.0' y='229.0' width='20' height='20' rx='2' fill='#338ced'><title>Jul 25 cohort, month 15: 80.1%</title></rect>
+<rect x='465.0' y='229.0' width='20' height='20' rx='2' fill='#338ced'><title>Jul 25 cohort, month 16: 79.5%</title></rect>
+<text x='16.0' y='265.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='10' fill='#191919' text-anchor='start' font-weight='normal'>Aug 25</text>
+<text x='104.0' y='265.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='10' fill='#666666' text-anchor='end' font-weight='normal'>n=214</text>
+<rect x='113.0' y='251.0' width='20' height='20' rx='2' fill='#0e3d7e'><title>Aug 25 cohort, month 0: 100.0%</title></rect>
+<rect x='135.0' y='251.0' width='20' height='20' rx='2' fill='#0e3d7e'><title>Aug 25 cohort, month 1: 99.5%</title></rect>
+<rect x='157.0' y='251.0' width='20' height='20' rx='2' fill='#0e3d7e'><title>Aug 25 cohort, month 2: 96.7%</title></rect>
+<rect x='179.0' y='251.0' width='20' height='20' rx='2' fill='#1757ac'><title>Aug 25 cohort, month 3: 93.0%</title></rect>
+<rect x='201.0' y='251.0' width='20' height='20' rx='2' fill='#1757ac'><title>Aug 25 cohort, month 4: 91.1%</title></rect>
+<rect x='223.0' y='251.0' width='20' height='20' rx='2' fill='#1757ac'><title>Aug 25 cohort, month 5: 91.6%</title></rect>
+<rect x='245.0' y='251.0' width='20' height='20' rx='2' fill='#2370cd'><title>Aug 25 cohort, month 6: 87.4%</title></rect>
+<rect x='267.0' y='251.0' width='20' height='20' rx='2' fill='#2370cd'><title>Aug 25 cohort, month 7: 85.5%</title></rect>
+<rect x='289.0' y='251.0' width='20' height='20' rx='2' fill='#338ced'><title>Aug 25 cohort, month 8: 82.7%</title></rect>
+<rect x='311.0' y='251.0' width='20' height='20' rx='2' fill='#2370cd'><title>Aug 25 cohort, month 9: 83.6%</title></rect>
+<rect x='333.0' y='251.0' width='20' height='20' rx='2' fill='#338ced'><title>Aug 25 cohort, month 10: 82.2%</title></rect>
+<rect x='355.0' y='251.0' width='20' height='20' rx='2' fill='#338ced'><title>Aug 25 cohort, month 11: 81.3%</title></rect>
+<rect x='377.0' y='251.0' width='20' height='20' rx='2' fill='#338ced'><title>Aug 25 cohort, month 12: 78.5%</title></rect>
+<rect x='399.0' y='251.0' width='20' height='20' rx='2' fill='#6aabf1'><title>Aug 25 cohort, month 13: 77.1%</title></rect>
+<rect x='421.0' y='251.0' width='20' height='20' rx='2' fill='#6aabf1'><title>Aug 25 cohort, month 14: 77.1%</title></rect>
+<rect x='443.0' y='251.0' width='20' height='20' rx='2' fill='#338ced'><title>Aug 25 cohort, month 15: 78.0%</title></rect>
+<text x='16.0' y='287.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='10' fill='#191919' text-anchor='start' font-weight='normal'>Sep 25</text>
+<text x='104.0' y='287.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='10' fill='#666666' text-anchor='end' font-weight='normal'>n=214</text>
+<rect x='113.0' y='273.0' width='20' height='20' rx='2' fill='#0e3d7e'><title>Sep 25 cohort, month 0: 100.0%</title></rect>
+<rect x='135.0' y='273.0' width='20' height='20' rx='2' fill='#0e3d7e'><title>Sep 25 cohort, month 1: 94.9%</title></rect>
+<rect x='157.0' y='273.0' width='20' height='20' rx='2' fill='#1757ac'><title>Sep 25 cohort, month 2: 93.5%</title></rect>
+<rect x='179.0' y='273.0' width='20' height='20' rx='2' fill='#1757ac'><title>Sep 25 cohort, month 3: 92.1%</title></rect>
+<rect x='201.0' y='273.0' width='20' height='20' rx='2' fill='#1757ac'><title>Sep 25 cohort, month 4: 89.7%</title></rect>
+<rect x='223.0' y='273.0' width='20' height='20' rx='2' fill='#1757ac'><title>Sep 25 cohort, month 5: 88.8%</title></rect>
+<rect x='245.0' y='273.0' width='20' height='20' rx='2' fill='#2370cd'><title>Sep 25 cohort, month 6: 87.8%</title></rect>
+<rect x='267.0' y='273.0' width='20' height='20' rx='2' fill='#2370cd'><title>Sep 25 cohort, month 7: 87.4%</title></rect>
+<rect x='289.0' y='273.0' width='20' height='20' rx='2' fill='#2370cd'><title>Sep 25 cohort, month 8: 88.3%</title></rect>
+<rect x='311.0' y='273.0' width='20' height='20' rx='2' fill='#2370cd'><title>Sep 25 cohort, month 9: 87.8%</title></rect>
+<rect x='333.0' y='273.0' width='20' height='20' rx='2' fill='#2370cd'><title>Sep 25 cohort, month 10: 86.9%</title></rect>
+<rect x='355.0' y='273.0' width='20' height='20' rx='2' fill='#2370cd'><title>Sep 25 cohort, month 11: 84.6%</title></rect>
+<rect x='377.0' y='273.0' width='20' height='20' rx='2' fill='#2370cd'><title>Sep 25 cohort, month 12: 85.5%</title></rect>
+<rect x='399.0' y='273.0' width='20' height='20' rx='2' fill='#2370cd'><title>Sep 25 cohort, month 13: 86.0%</title></rect>
+<rect x='421.0' y='273.0' width='20' height='20' rx='2' fill='#2370cd'><title>Sep 25 cohort, month 14: 86.0%</title></rect>
+<text x='16.0' y='309.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='10' fill='#191919' text-anchor='start' font-weight='normal'>Oct 25</text>
+<text x='104.0' y='309.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='10' fill='#666666' text-anchor='end' font-weight='normal'>n=205</text>
+<rect x='113.0' y='295.0' width='20' height='20' rx='2' fill='#0e3d7e'><title>Oct 25 cohort, month 0: 100.0%</title></rect>
+<rect x='135.0' y='295.0' width='20' height='20' rx='2' fill='#0e3d7e'><title>Oct 25 cohort, month 1: 99.0%</title></rect>
+<rect x='157.0' y='295.0' width='20' height='20' rx='2' fill='#0e3d7e'><title>Oct 25 cohort, month 2: 96.6%</title></rect>
+<rect x='179.0' y='295.0' width='20' height='20' rx='2' fill='#0e3d7e'><title>Oct 25 cohort, month 3: 94.6%</title></rect>
+<rect x='201.0' y='295.0' width='20' height='20' rx='2' fill='#1757ac'><title>Oct 25 cohort, month 4: 92.2%</title></rect>
+<rect x='223.0' y='295.0' width='20' height='20' rx='2' fill='#1757ac'><title>Oct 25 cohort, month 5: 89.3%</title></rect>
+<rect x='245.0' y='295.0' width='20' height='20' rx='2' fill='#2370cd'><title>Oct 25 cohort, month 6: 86.8%</title></rect>
+<rect x='267.0' y='295.0' width='20' height='20' rx='2' fill='#2370cd'><title>Oct 25 cohort, month 7: 83.4%</title></rect>
+<rect x='289.0' y='295.0' width='20' height='20' rx='2' fill='#338ced'><title>Oct 25 cohort, month 8: 82.4%</title></rect>
+<rect x='311.0' y='295.0' width='20' height='20' rx='2' fill='#338ced'><title>Oct 25 cohort, month 9: 82.0%</title></rect>
+<rect x='333.0' y='295.0' width='20' height='20' rx='2' fill='#338ced'><title>Oct 25 cohort, month 10: 81.5%</title></rect>
+<rect x='355.0' y='295.0' width='20' height='20' rx='2' fill='#338ced'><title>Oct 25 cohort, month 11: 80.0%</title></rect>
+<rect x='377.0' y='295.0' width='20' height='20' rx='2' fill='#338ced'><title>Oct 25 cohort, month 12: 81.5%</title></rect>
+<rect x='399.0' y='295.0' width='20' height='20' rx='2' fill='#338ced'><title>Oct 25 cohort, month 13: 79.5%</title></rect>
+<text x='16.0' y='331.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='10' fill='#191919' text-anchor='start' font-weight='normal'>Nov 25</text>
+<text x='104.0' y='331.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='10' fill='#666666' text-anchor='end' font-weight='normal'>n=250</text>
+<rect x='113.0' y='317.0' width='20' height='20' rx='2' fill='#0e3d7e'><title>Nov 25 cohort, month 0: 100.0%</title></rect>
+<rect x='135.0' y='317.0' width='20' height='20' rx='2' fill='#0e3d7e'><title>Nov 25 cohort, month 1: 98.4%</title></rect>
+<rect x='157.0' y='317.0' width='20' height='20' rx='2' fill='#0e3d7e'><title>Nov 25 cohort, month 2: 96.8%</title></rect>
+<rect x='179.0' y='317.0' width='20' height='20' rx='2' fill='#0e3d7e'><title>Nov 25 cohort, month 3: 94.4%</title></rect>
+<rect x='201.0' y='317.0' width='20' height='20' rx='2' fill='#1757ac'><title>Nov 25 cohort, month 4: 91.2%</title></rect>
+<rect x='223.0' y='317.0' width='20' height='20' rx='2' fill='#1757ac'><title>Nov 25 cohort, month 5: 90.8%</title></rect>
+<rect x='245.0' y='317.0' width='20' height='20' rx='2' fill='#1757ac'><title>Nov 25 cohort, month 6: 88.8%</title></rect>
+<rect x='267.0' y='317.0' width='20' height='20' rx='2' fill='#2370cd'><title>Nov 25 cohort, month 7: 88.4%</title></rect>
+<rect x='289.0' y='317.0' width='20' height='20' rx='2' fill='#2370cd'><title>Nov 25 cohort, month 8: 86.4%</title></rect>
+<rect x='311.0' y='317.0' width='20' height='20' rx='2' fill='#2370cd'><title>Nov 25 cohort, month 9: 85.2%</title></rect>
+<rect x='333.0' y='317.0' width='20' height='20' rx='2' fill='#2370cd'><title>Nov 25 cohort, month 10: 84.4%</title></rect>
+<rect x='355.0' y='317.0' width='20' height='20' rx='2' fill='#2370cd'><title>Nov 25 cohort, month 11: 83.6%</title></rect>
+<rect x='377.0' y='317.0' width='20' height='20' rx='2' fill='#2370cd'><title>Nov 25 cohort, month 12: 83.2%</title></rect>
+<text x='16.0' y='353.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='10' fill='#191919' text-anchor='start' font-weight='normal'>Dec 25</text>
+<text x='104.0' y='353.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='10' fill='#666666' text-anchor='end' font-weight='normal'>n=222</text>
+<rect x='113.0' y='339.0' width='20' height='20' rx='2' fill='#0e3d7e'><title>Dec 25 cohort, month 0: 100.0%</title></rect>
+<rect x='135.0' y='339.0' width='20' height='20' rx='2' fill='#0e3d7e'><title>Dec 25 cohort, month 1: 97.3%</title></rect>
+<rect x='157.0' y='339.0' width='20' height='20' rx='2' fill='#0e3d7e'><title>Dec 25 cohort, month 2: 95.0%</title></rect>
+<rect x='179.0' y='339.0' width='20' height='20' rx='2' fill='#1757ac'><title>Dec 25 cohort, month 3: 94.1%</title></rect>
+<rect x='201.0' y='339.0' width='20' height='20' rx='2' fill='#1757ac'><title>Dec 25 cohort, month 4: 91.9%</title></rect>
+<rect x='223.0' y='339.0' width='20' height='20' rx='2' fill='#2370cd'><title>Dec 25 cohort, month 5: 87.4%</title></rect>
+<rect x='245.0' y='339.0' width='20' height='20' rx='2' fill='#2370cd'><title>Dec 25 cohort, month 6: 83.8%</title></rect>
+<rect x='267.0' y='339.0' width='20' height='20' rx='2' fill='#338ced'><title>Dec 25 cohort, month 7: 82.4%</title></rect>
+<rect x='289.0' y='339.0' width='20' height='20' rx='2' fill='#338ced'><title>Dec 25 cohort, month 8: 82.4%</title></rect>
+<rect x='311.0' y='339.0' width='20' height='20' rx='2' fill='#338ced'><title>Dec 25 cohort, month 9: 81.1%</title></rect>
+<rect x='333.0' y='339.0' width='20' height='20' rx='2' fill='#338ced'><title>Dec 25 cohort, month 10: 79.7%</title></rect>
+<rect x='355.0' y='339.0' width='20' height='20' rx='2' fill='#338ced'><title>Dec 25 cohort, month 11: 77.5%</title></rect>
+<text x='16.0' y='375.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='10' fill='#191919' text-anchor='start' font-weight='normal'>Jan 26</text>
+<text x='104.0' y='375.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='10' fill='#666666' text-anchor='end' font-weight='normal'>n=305</text>
+<rect x='113.0' y='361.0' width='20' height='20' rx='2' fill='#0e3d7e'><title>Jan 26 cohort, month 0: 100.0%</title></rect>
+<rect x='135.0' y='361.0' width='20' height='20' rx='2' fill='#0e3d7e'><title>Jan 26 cohort, month 1: 96.1%</title></rect>
+<rect x='157.0' y='361.0' width='20' height='20' rx='2' fill='#1757ac'><title>Jan 26 cohort, month 2: 92.8%</title></rect>
+<rect x='179.0' y='361.0' width='20' height='20' rx='2' fill='#1757ac'><title>Jan 26 cohort, month 3: 89.2%</title></rect>
+<rect x='201.0' y='361.0' width='20' height='20' rx='2' fill='#2370cd'><title>Jan 26 cohort, month 4: 87.5%</title></rect>
+<rect x='223.0' y='361.0' width='20' height='20' rx='2' fill='#2370cd'><title>Jan 26 cohort, month 5: 85.6%</title></rect>
+<rect x='245.0' y='361.0' width='20' height='20' rx='2' fill='#2370cd'><title>Jan 26 cohort, month 6: 84.9%</title></rect>
+<rect x='267.0' y='361.0' width='20' height='20' rx='2' fill='#2370cd'><title>Jan 26 cohort, month 7: 84.6%</title></rect>
+<rect x='289.0' y='361.0' width='20' height='20' rx='2' fill='#2370cd'><title>Jan 26 cohort, month 8: 84.3%</title></rect>
+<rect x='311.0' y='361.0' width='20' height='20' rx='2' fill='#338ced'><title>Jan 26 cohort, month 9: 81.6%</title></rect>
+<rect x='333.0' y='361.0' width='20' height='20' rx='2' fill='#338ced'><title>Jan 26 cohort, month 10: 80.7%</title></rect>
+<text x='16.0' y='397.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='10' fill='#191919' text-anchor='start' font-weight='normal'>Feb 26</text>
+<text x='104.0' y='397.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='10' fill='#666666' text-anchor='end' font-weight='normal'>n=299</text>
+<rect x='113.0' y='383.0' width='20' height='20' rx='2' fill='#0e3d7e'><title>Feb 26 cohort, month 0: 100.0%</title></rect>
+<rect x='135.0' y='383.0' width='20' height='20' rx='2' fill='#0e3d7e'><title>Feb 26 cohort, month 1: 96.7%</title></rect>
+<rect x='157.0' y='383.0' width='20' height='20' rx='2' fill='#1757ac'><title>Feb 26 cohort, month 2: 93.0%</title></rect>
+<rect x='179.0' y='383.0' width='20' height='20' rx='2' fill='#1757ac'><title>Feb 26 cohort, month 3: 91.6%</title></rect>
+<rect x='201.0' y='383.0' width='20' height='20' rx='2' fill='#1757ac'><title>Feb 26 cohort, month 4: 90.3%</title></rect>
+<rect x='223.0' y='383.0' width='20' height='20' rx='2' fill='#1757ac'><title>Feb 26 cohort, month 5: 89.6%</title></rect>
+<rect x='245.0' y='383.0' width='20' height='20' rx='2' fill='#2370cd'><title>Feb 26 cohort, month 6: 87.6%</title></rect>
+<rect x='267.0' y='383.0' width='20' height='20' rx='2' fill='#2370cd'><title>Feb 26 cohort, month 7: 87.6%</title></rect>
+<rect x='289.0' y='383.0' width='20' height='20' rx='2' fill='#2370cd'><title>Feb 26 cohort, month 8: 85.3%</title></rect>
+<rect x='311.0' y='383.0' width='20' height='20' rx='2' fill='#2370cd'><title>Feb 26 cohort, month 9: 83.6%</title></rect>
+<text x='16.0' y='419.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='10' fill='#191919' text-anchor='start' font-weight='normal'>Mar 26</text>
+<text x='104.0' y='419.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='10' fill='#666666' text-anchor='end' font-weight='normal'>n=330</text>
+<rect x='113.0' y='405.0' width='20' height='20' rx='2' fill='#0e3d7e'><title>Mar 26 cohort, month 0: 100.0%</title></rect>
+<rect x='135.0' y='405.0' width='20' height='20' rx='2' fill='#0e3d7e'><title>Mar 26 cohort, month 1: 96.4%</title></rect>
+<rect x='157.0' y='405.0' width='20' height='20' rx='2' fill='#1757ac'><title>Mar 26 cohort, month 2: 93.9%</title></rect>
+<rect x='179.0' y='405.0' width='20' height='20' rx='2' fill='#1757ac'><title>Mar 26 cohort, month 3: 90.9%</title></rect>
+<rect x='201.0' y='405.0' width='20' height='20' rx='2' fill='#1757ac'><title>Mar 26 cohort, month 4: 89.1%</title></rect>
+<rect x='223.0' y='405.0' width='20' height='20' rx='2' fill='#2370cd'><title>Mar 26 cohort, month 5: 87.6%</title></rect>
+<rect x='245.0' y='405.0' width='20' height='20' rx='2' fill='#2370cd'><title>Mar 26 cohort, month 6: 87.3%</title></rect>
+<rect x='267.0' y='405.0' width='20' height='20' rx='2' fill='#2370cd'><title>Mar 26 cohort, month 7: 86.1%</title></rect>
+<rect x='289.0' y='405.0' width='20' height='20' rx='2' fill='#2370cd'><title>Mar 26 cohort, month 8: 85.8%</title></rect>
+<text x='16.0' y='441.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='10' fill='#191919' text-anchor='start' font-weight='normal'>Apr 26</text>
+<text x='104.0' y='441.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='10' fill='#666666' text-anchor='end' font-weight='normal'>n=385</text>
+<rect x='113.0' y='427.0' width='20' height='20' rx='2' fill='#0e3d7e'><title>Apr 26 cohort, month 0: 100.0%</title></rect>
+<rect x='135.0' y='427.0' width='20' height='20' rx='2' fill='#0e3d7e'><title>Apr 26 cohort, month 1: 97.4%</title></rect>
+<rect x='157.0' y='427.0' width='20' height='20' rx='2' fill='#0e3d7e'><title>Apr 26 cohort, month 2: 95.3%</title></rect>
+<rect x='179.0' y='427.0' width='20' height='20' rx='2' fill='#1757ac'><title>Apr 26 cohort, month 3: 92.2%</title></rect>
+<rect x='201.0' y='427.0' width='20' height='20' rx='2' fill='#1757ac'><title>Apr 26 cohort, month 4: 90.4%</title></rect>
+<rect x='223.0' y='427.0' width='20' height='20' rx='2' fill='#1757ac'><title>Apr 26 cohort, month 5: 89.3%</title></rect>
+<rect x='245.0' y='427.0' width='20' height='20' rx='2' fill='#2370cd'><title>Apr 26 cohort, month 6: 86.5%</title></rect>
+<rect x='267.0' y='427.0' width='20' height='20' rx='2' fill='#2370cd'><title>Apr 26 cohort, month 7: 86.5%</title></rect>
+<text x='16.0' y='463.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='10' fill='#191919' text-anchor='start' font-weight='normal'>May 26</text>
+<text x='104.0' y='463.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='10' fill='#666666' text-anchor='end' font-weight='normal'>n=419</text>
+<rect x='113.0' y='449.0' width='20' height='20' rx='2' fill='#0e3d7e'><title>May 26 cohort, month 0: 100.0%</title></rect>
+<rect x='135.0' y='449.0' width='20' height='20' rx='2' fill='#0e3d7e'><title>May 26 cohort, month 1: 96.4%</title></rect>
+<rect x='157.0' y='449.0' width='20' height='20' rx='2' fill='#1757ac'><title>May 26 cohort, month 2: 93.3%</title></rect>
+<rect x='179.0' y='449.0' width='20' height='20' rx='2' fill='#1757ac'><title>May 26 cohort, month 3: 91.4%</title></rect>
+<rect x='201.0' y='449.0' width='20' height='20' rx='2' fill='#1757ac'><title>May 26 cohort, month 4: 88.8%</title></rect>
+<rect x='223.0' y='449.0' width='20' height='20' rx='2' fill='#2370cd'><title>May 26 cohort, month 5: 87.1%</title></rect>
+<rect x='245.0' y='449.0' width='20' height='20' rx='2' fill='#2370cd'><title>May 26 cohort, month 6: 86.4%</title></rect>
+<text x='16.0' y='485.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='10' fill='#191919' text-anchor='start' font-weight='normal'>Jun 26</text>
+<text x='104.0' y='485.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='10' fill='#666666' text-anchor='end' font-weight='normal'>n=391</text>
+<rect x='113.0' y='471.0' width='20' height='20' rx='2' fill='#0e3d7e'><title>Jun 26 cohort, month 0: 100.0%</title></rect>
+<rect x='135.0' y='471.0' width='20' height='20' rx='2' fill='#0e3d7e'><title>Jun 26 cohort, month 1: 96.7%</title></rect>
+<rect x='157.0' y='471.0' width='20' height='20' rx='2' fill='#1757ac'><title>Jun 26 cohort, month 2: 92.3%</title></rect>
+<rect x='179.0' y='471.0' width='20' height='20' rx='2' fill='#1757ac'><title>Jun 26 cohort, month 3: 89.5%</title></rect>
+<rect x='201.0' y='471.0' width='20' height='20' rx='2' fill='#2370cd'><title>Jun 26 cohort, month 4: 87.0%</title></rect>
+<rect x='223.0' y='471.0' width='20' height='20' rx='2' fill='#2370cd'><title>Jun 26 cohort, month 5: 85.2%</title></rect>
+<text x='16.0' y='507.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='10' fill='#191919' text-anchor='start' font-weight='normal'>Jul 26</text>
+<text x='104.0' y='507.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='10' fill='#666666' text-anchor='end' font-weight='normal'>n=437</text>
+<rect x='113.0' y='493.0' width='20' height='20' rx='2' fill='#0e3d7e'><title>Jul 26 cohort, month 0: 100.0%</title></rect>
+<rect x='135.0' y='493.0' width='20' height='20' rx='2' fill='#0e3d7e'><title>Jul 26 cohort, month 1: 96.8%</title></rect>
+<rect x='157.0' y='493.0' width='20' height='20' rx='2' fill='#0e3d7e'><title>Jul 26 cohort, month 2: 94.5%</title></rect>
+<rect x='179.0' y='493.0' width='20' height='20' rx='2' fill='#1757ac'><title>Jul 26 cohort, month 3: 92.7%</title></rect>
+<rect x='201.0' y='493.0' width='20' height='20' rx='2' fill='#1757ac'><title>Jul 26 cohort, month 4: 91.3%</title></rect>
+<text x='16.0' y='529.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='10' fill='#191919' text-anchor='start' font-weight='normal'>Aug 26</text>
+<text x='104.0' y='529.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='10' fill='#666666' text-anchor='end' font-weight='normal'>n=302</text>
+<rect x='113.0' y='515.0' width='20' height='20' rx='2' fill='#0e3d7e'><title>Aug 26 cohort, month 0: 100.0%</title></rect>
+<rect x='135.0' y='515.0' width='20' height='20' rx='2' fill='#0e3d7e'><title>Aug 26 cohort, month 1: 95.7%</title></rect>
+<rect x='157.0' y='515.0' width='20' height='20' rx='2' fill='#1757ac'><title>Aug 26 cohort, month 2: 92.4%</title></rect>
+<rect x='179.0' y='515.0' width='20' height='20' rx='2' fill='#1757ac'><title>Aug 26 cohort, month 3: 91.7%</title></rect>
+<text x='16.0' y='551.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='10' fill='#191919' text-anchor='start' font-weight='normal'>Sep 26</text>
+<text x='104.0' y='551.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='10' fill='#666666' text-anchor='end' font-weight='normal'>n=209</text>
+<rect x='113.0' y='537.0' width='20' height='20' rx='2' fill='#0e3d7e'><title>Sep 26 cohort, month 0: 100.0%</title></rect>
+<rect x='135.0' y='537.0' width='20' height='20' rx='2' fill='#0e3d7e'><title>Sep 26 cohort, month 1: 98.6%</title></rect>
+<rect x='157.0' y='537.0' width='20' height='20' rx='2' fill='#0e3d7e'><title>Sep 26 cohort, month 2: 95.7%</title></rect>
+<text x='16.0' y='573.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='10' fill='#191919' text-anchor='start' font-weight='normal'>Oct 26</text>
+<text x='104.0' y='573.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='10' fill='#666666' text-anchor='end' font-weight='normal'>n=124</text>
+<rect x='113.0' y='559.0' width='20' height='20' rx='2' fill='#0e3d7e'><title>Oct 26 cohort, month 0: 100.0%</title></rect>
+<rect x='135.0' y='559.0' width='20' height='20' rx='2' fill='#0e3d7e'><title>Oct 26 cohort, month 1: 95.2%</title></rect>
+<text x='16.0' y='595.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='10' fill='#191919' text-anchor='start' font-weight='normal'>Nov 26</text>
+<text x='104.0' y='595.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='10' fill='#666666' text-anchor='end' font-weight='normal'>n=49</text>
+<rect x='113.0' y='581.0' width='20' height='20' rx='2' fill='#0e3d7e'><title>Nov 26 cohort, month 0: 100.0%</title></rect>
+<text x='112.0' y='624.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='11' fill='#666666' text-anchor='start' font-weight='normal'>Logo retention</text>
+<rect x='112' y='630' width='42' height='10' rx='2' fill='#cce3fd'/>
+<rect x='156' y='630' width='42' height='10' rx='2' fill='#9dc8f7'/>
+<rect x='200' y='630' width='42' height='10' rx='2' fill='#6aabf1'/>
+<rect x='244' y='630' width='42' height='10' rx='2' fill='#338ced'/>
+<rect x='288' y='630' width='42' height='10' rx='2' fill='#2370cd'/>
+<rect x='332' y='630' width='42' height='10' rx='2' fill='#1757ac'/>
+<rect x='376' y='630' width='42' height='10' rx='2' fill='#0e3d7e'/>
+<text x='112.0' y='656.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='10' fill='#666666' text-anchor='start' font-weight='normal'>≤ 60%</text>
+<text x='418.0' y='656.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='10' fill='#666666' text-anchor='end' font-weight='normal'>100%</text>
+</svg>

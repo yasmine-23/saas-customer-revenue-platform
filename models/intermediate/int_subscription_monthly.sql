@@ -3,11 +3,15 @@ with periods as (
     from {{ ref('int_subscription_periods') }}
 ),
 
+-- The calendar runs from the first event to the as-of date of the dataset, so
+-- subscriptions that are still active keep being reported after their last event.
 month_bounds as (
     select
-        date_trunc('month', min(valid_from)) as first_month,
-        date_trunc('month', max(valid_from)) as last_month
+        date_trunc('month', min(periods.valid_from)) as first_month,
+        date_trunc('month', cast(meta.as_of_date as date)) as last_month
     from periods
+    cross join {{ source('raw', 'dataset_meta') }} as meta
+    group by meta.as_of_date
 ),
 
 months as (
