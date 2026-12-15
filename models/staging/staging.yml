@@ -1,0 +1,88 @@
+version: 2
+
+sources:
+  - name: raw
+    schema: raw
+    tables:
+      - name: customers
+      - name: plans
+      - name: invoices
+      - name: subscription_events
+      - name: dataset_meta
+      # Written by scripts/generate_data.py; only exist for the "generated" dataset.
+      - name: expected_monthly_metrics
+      - name: expected_cohort_retention
+
+models:
+  - name: stg_customers
+    columns:
+      - name: customer_id
+        data_tests: [not_null, unique]
+      - name: country
+        data_tests: [not_null]
+
+  - name: stg_plans
+    columns:
+      - name: plan_id
+        data_tests: [not_null, unique]
+      - name: billing_interval
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: ['monthly', 'annual']
+      - name: price_amount
+        data_tests: [not_null]
+      - name: currency
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: ['EUR']
+
+  - name: stg_invoices
+    columns:
+      - name: invoice_id
+        data_tests: [not_null, unique]
+      - name: invoice_date
+        data_tests: [not_null]
+      - name: amount
+        data_tests: [not_null]
+      - name: currency
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: ['EUR']
+      - name: subscription_id
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('stg_subscription_events')
+                field: subscription_id
+
+  - name: stg_subscription_events
+    columns:
+      - name: event_id
+        data_tests: [not_null, unique]
+      - name: subscription_id
+        data_tests: [not_null]
+      - name: effective_date
+        data_tests: [not_null]
+      - name: event_type
+        data_tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: ['started', 'plan_changed', 'cancelled', 'reactivated']
+      - name: customer_id
+        data_tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('stg_customers')
+                field: customer_id
+      - name: plan_id
+        data_tests:
+          - relationships:
+              arguments:
+                to: ref('stg_plans')
+                field: plan_id

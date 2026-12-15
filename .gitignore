@@ -1,10 +1,13 @@
-
 .venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
 
+# Built or generated, never committed
 data/saas.duckdb
-
 data/saas.duckdb.wal
-
+data/generated/
 target/
-
 logs/
+dbt_packages/
+.user.yml

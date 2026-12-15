@@ -1,0 +1,29 @@
+<svg xmlns='http://www.w3.org/2000/svg' width='760' height='320' viewBox='0 0 760 320' role='img' aria-label='Closing MRR by month'>
+<title>Closing MRR by month</title>
+<rect width='760' height='320' fill='#ffffff' rx='8'/>
+<text x='64.0' y='26.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='16' fill='#191919' text-anchor='start' font-weight='600'>Closing MRR by month</text>
+<text x='64.0' y='44.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='12' fill='#666666' text-anchor='start' font-weight='normal'>5,000 generated customers, seed 42 (EUR)</text>
+<line x1='64' x2='664' y1='280.0' y2='280.0' stroke='#c2c2c2' stroke-width='1'/>
+<text x='56.0' y='284.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='11' fill='#666666' text-anchor='end' font-weight='normal'>€0k</text>
+<line x1='64' x2='664' y1='235.2' y2='235.2' stroke='#e7e7e7' stroke-width='1'/>
+<text x='56.0' y='239.2' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='11' fill='#666666' text-anchor='end' font-weight='normal'>€50k</text>
+<line x1='64' x2='664' y1='190.4' y2='190.4' stroke='#e7e7e7' stroke-width='1'/>
+<text x='56.0' y='194.4' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='11' fill='#666666' text-anchor='end' font-weight='normal'>€100k</text>
+<line x1='64' x2='664' y1='145.6' y2='145.6' stroke='#e7e7e7' stroke-width='1'/>
+<text x='56.0' y='149.6' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='11' fill='#666666' text-anchor='end' font-weight='normal'>€150k</text>
+<line x1='64' x2='664' y1='100.8' y2='100.8' stroke='#e7e7e7' stroke-width='1'/>
+<text x='56.0' y='104.8' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='11' fill='#666666' text-anchor='end' font-weight='normal'>€200k</text>
+<line x1='64' x2='664' y1='56.0' y2='56.0' stroke='#e7e7e7' stroke-width='1'/>
+<text x='56.0' y='60.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='11' fill='#666666' text-anchor='end' font-weight='normal'>€250k</text>
+<text x='64.0' y='298.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='11' fill='#666666' text-anchor='middle' font-weight='normal'>Jan 25</text>
+<text x='145.8' y='298.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='11' fill='#666666' text-anchor='middle' font-weight='normal'>Apr 25</text>
+<text x='227.6' y='298.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='11' fill='#666666' text-anchor='middle' font-weight='normal'>Jul 25</text>
+<text x='309.5' y='298.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='11' fill='#666666' text-anchor='middle' font-weight='normal'>Oct 25</text>
+<text x='391.3' y='298.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='11' fill='#666666' text-anchor='middle' font-weight='normal'>Jan 26</text>
+<text x='473.1' y='298.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='11' fill='#666666' text-anchor='middle' font-weight='normal'>Apr 26</text>
+<text x='554.9' y='298.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='11' fill='#666666' text-anchor='middle' font-weight='normal'>Jul 26</text>
+<text x='664.0' y='298.0' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='11' fill='#666666' text-anchor='middle' font-weight='normal'>Nov 26</text>
+<polyline points='64.0,279.7 91.3,278.2 118.5,275.6 145.8,272.3 173.1,268.4 200.4,264.0 227.6,257.7 254.9,248.9 282.2,240.3 309.5,231.7 336.7,221.0 364.0,212.0 391.3,200.9 418.5,190.7 445.8,178.1 473.1,162.7 500.4,146.7 527.6,132.7 554.9,116.5 582.2,108.4 609.5,101.9 636.7,99.7 664.0,99.5' fill='none' stroke='#257de0' stroke-width='2' stroke-linejoin='round' stroke-linecap='round'/>
+<circle cx='664.0' cy='99.5' r='4' fill='#257de0' stroke='#ffffff' stroke-width='2'/>
+<text x='674.0' y='103.5' font-family='Inter, Segoe UI, Helvetica, Arial, sans-serif' font-size='12' fill='#191919' text-anchor='start' font-weight='600'>€201,490</text>
+</svg>
