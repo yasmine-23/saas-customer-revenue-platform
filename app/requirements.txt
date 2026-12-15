@@ -1,0 +1,7 @@
+# Read by Streamlit Community Cloud, which looks for a requirements file next to the
+# app first. Same pins as requirements.txt + requirements-app.txt (checked by
+# python_tests/test_dashboard.py).
+duckdb==2.0.1
+dbt-core==1.12.8
+dbt-duckdb==1.11.1
+streamlit==1.68.0
