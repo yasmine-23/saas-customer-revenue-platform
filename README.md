@@ -4,7 +4,7 @@ An end-to-end data engineering project that turns SaaS subscription events and i
 
 Every figure is checked twice: against a hand-calculated reference dataset, and against an independent Python calculation on up to 50,000 generated customers.
 
-**Live dashboard:** https://saas-customer-revenue-platform-gyg8zpgrvdsa28o4empzq4.streamlit.app/ (built from the generated dataset on its first start; allow a minute if the app was asleep).
+**Live dashboard:** https://saas-customer-revenue-platform.streamlit.app/ (built from the generated dataset on its first start; allow a minute if the app was asleep).
 
 **Stack:** Python, DuckDB, dbt Core, Apache Airflow, Streamlit, pytest, ruff, GitHub Actions.
 
