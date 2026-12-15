@@ -104,7 +104,19 @@ Each table has an enforced dbt **contract** (column names and types) and documen
 streamlit run app/dashboard.py
 ```
 
-Build a dataset first (see below). `python_tests/test_dashboard.py` runs the app headlessly on a small fixture database: it checks the headline figures, the month filter and the message shown when the database is missing.
+If `data/saas.duckdb` is missing, the first run builds it on the generated dataset (5,000 customers, seed 42) with [`app/build_database.py`](app/build_database.py): generation, load, then `dbt build` with all its tests. If any step or test fails, the database is deleted and the dashboard shows the error instead of unchecked figures.
+
+### Deploy on Streamlit Community Cloud
+
+The database is not committed, so the hosted app builds it on its first start (about a minute) and keeps it until the app restarts.
+
+1. Sign in at [share.streamlit.io](https://share.streamlit.io) with GitHub.
+2. Create an app from this repository, branch `main`, main file `app/dashboard.py`.
+3. In *Advanced settings*, choose Python 3.12.
+
+Streamlit Cloud installs [`app/requirements.txt`](app/requirements.txt), which repeats the project pins; a test fails if they drift apart.
+
+`python_tests/test_dashboard.py` runs the app headlessly on a small fixture database: it checks the headline figures, the month filter and the message shown when the database is missing.
 
 ## Run locally
 

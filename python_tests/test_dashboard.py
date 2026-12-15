@@ -76,3 +76,14 @@ def test_missing_database_shows_build_instructions(tmp_path, monkeypatch):
     assert not app.exception
     assert "dbt build" in app.error[0].value
 
+
+
+def test_hosting_requirements_match_the_project_pins():
+    root = Path(APP).parents[1]
+
+    def pins(path):
+        lines = (line.strip() for line in path.read_text(encoding="utf-8").splitlines())
+        return {line for line in lines if line and not line.startswith(("#", "-r"))}
+
+    project = pins(root / "requirements.txt") | pins(root / "requirements-app.txt")
+    assert pins(root / "app" / "requirements.txt") == project

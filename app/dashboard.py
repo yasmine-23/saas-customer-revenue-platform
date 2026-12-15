@@ -2,13 +2,16 @@
 
     streamlit run app/dashboard.py
 
-Reads `data/saas.duckdb` (or the file named by SAAS_DUCKDB) in read-only mode, so run
-`scripts/load_raw.py` and `dbt build` first. It only reads the `marts` tables: every
-figure shown here is one the dbt tests have already checked.
+Reads `data/saas.duckdb` (or the file named by SAAS_DUCKDB) in read-only mode. If the
+default database is missing, the first run builds it on the generated dataset (see
+`app/build_database.py`), which is how the hosted copy starts. It only reads the `marts`
+tables: every figure shown here is one the dbt tests have already checked.
 """
 from __future__ import annotations
 
 import os
+import subprocess
+import sys
 from pathlib import Path
 
 import altair as alt
@@ -16,8 +19,14 @@ import duckdb
 import pandas as pd
 import streamlit as st
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import build_database  # noqa: E402  (sibling module, found through the line above)
+
 ROOT = Path(__file__).resolve().parents[1]
-DATABASE = Path(os.environ.get("SAAS_DUCKDB", ROOT / "data" / "saas.duckdb"))
+# SAAS_DUCKDB points the dashboard at another file (the tests use it); that file is
+# never built automatically.
+CUSTOM_DATABASE = os.environ.get("SAAS_DUCKDB")
+DATABASE = Path(CUSTOM_DATABASE) if CUSTOM_DATABASE else build_database.DATABASE
 
 # Fixed order: a movement keeps its color whatever the month or filter.
 MOVEMENTS = {
@@ -386,8 +395,27 @@ def country_tab(data: dict[str, pd.DataFrame], month: pd.Timestamp) -> None:
     )
 
 
+@st.cache_resource(show_spinner=False)
+def ensure_database() -> None:
+    """Build the default database once per server process (all visitors wait on it)."""
+    if build_database.is_complete():
+        return
+    with st.spinner(
+        "First start: generating 5,000 customers and running dbt with its tests "
+        "(about a minute)..."
+    ):
+        try:
+            build_database.build()
+        except (subprocess.CalledProcessError, RuntimeError) as error:
+            st.error(f"Building the database failed: {error}")
+            st.stop()
+    query.clear()
+
+
 def main() -> None:
     st.set_page_config(page_title="SaaS revenue", page_icon="📈", layout="wide")
+    if not CUSTOM_DATABASE and not build_database.is_complete():
+        ensure_database()
     if not DATABASE.is_file():
         st.error(
             f"No database at `{DATABASE}`. Build it first:\n\n"
