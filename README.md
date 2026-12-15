@@ -4,7 +4,7 @@ An end-to-end data engineering project that turns SaaS subscription events and i
 
 Every figure is checked twice: against a hand-calculated reference dataset, and against an independent Python calculation on up to 50,000 generated customers.
 
-**Stack:** Python, DuckDB, dbt Core, Apache Airflow, pytest, ruff, GitHub Actions.
+**Stack:** Python, DuckDB, dbt Core, Apache Airflow, Streamlit, pytest, ruff, GitHub Actions.
 
 ## Architecture
 
@@ -23,6 +23,10 @@ flowchart TD
     Cust --> Ret["marts: NRR, GRR, logo churn"]
     Cust --> Country["marts: MRR by country"]
     Cust --> Cohort["marts: cohort retention"]
+    Mrr --> App["Streamlit dashboard"]
+    Ret --> App
+    Country --> App
+    Cohort --> App
     Staging --> Rev["marts: MRR and invoiced amounts"]
     Mrr --> Rev
 ```
@@ -86,6 +90,22 @@ The charts are plain SVG drawn from the marts by `scripts/plot_results.py` (no p
 
 Each table has an enforced dbt **contract** (column names and types) and documented columns in [`models/marts/marts.yml`](models/marts/marts.yml): a change that would break a dashboard stops the build instead.
 
+## Dashboard
+
+[`app/dashboard.py`](app/dashboard.py) is a Streamlit dashboard on the marts. It reads the DuckDB file in read-only mode and runs no calculation of its own beyond weighting the average cohort curve, so every figure it shows is one the dbt tests have checked.
+
+- **Headline figures** for a chosen month: closing MRR, active customers, NRR, GRR and logo churn, each compared with the previous month.
+- **MRR**: closing MRR over time, the monthly movements (new, expansion, reactivation, contraction, churn), and MRR next to invoiced amounts.
+- **Retention**: monthly NRR and GRR, and logo churn.
+- **Cohorts**: a logo or revenue retention heatmap by signup cohort, with a filter for small cohorts, and the average retention curve.
+- **Countries**: MRR, share, active customers and ARPA by country for the chosen month.
+
+```bash
+streamlit run app/dashboard.py
+```
+
+Build a dataset first (see below). `python_tests/test_dashboard.py` runs the app headlessly on a small fixture database: it checks the headline figures, the month filter and the message shown when the database is missing.
+
 ## Run locally
 
 Create a Python 3.12 environment (Git Bash on Windows shown; on Linux or macOS use `python3 -m venv .venv` and `source .venv/bin/activate`).
@@ -95,6 +115,8 @@ python -m venv .venv
 source .venv/Scripts/activate
 python -m pip install -r requirements-dev.txt
 ```
+
+`requirements.txt` holds the pipeline (DuckDB, dbt), `requirements-app.txt` adds Streamlit, and `requirements-dev.txt` adds the test and lint tools.
 
 Reference dataset:
 
@@ -148,7 +170,7 @@ The DAG [`dags/saas_revenue_pipeline.py`](dags/saas_revenue_pipeline.py) runs `g
 
 The [workflow](.github/workflows/saas-pipeline.yml) has three jobs:
 
-1. Lint (ruff) and Python tests.
+1. Lint (ruff) and Python tests, including the dashboard test.
 2. dbt on 5,000 and on 50,000 generated customers (a matrix), including the ground-truth comparisons.
 3. The Airflow DAG on the reference dataset, which also removes `invoices.csv`, checks that the DAG fails before dbt starts, restores the file and reruns it successfully.
 
